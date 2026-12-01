@@ -1,0 +1,2 @@
+print("Welcome to AWS Git Practice")
+print("I am learning Git as a DevOps Engineer")
